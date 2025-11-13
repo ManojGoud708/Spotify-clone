@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Spotify Clone - Demo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <h2 class="brand">SOUND<span>IFY</span></h2>
+      <nav class="nav">
+        <a class="active">Home</a>
+        <a>Search</a>
+        <a>Your Library</a>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <header class="main-header">
+        <h1>Discover</h1>
+        <p class="sub">A lightweight responsive Spotify-like demo</p>
+      </header>
+
+      <section class="tracks-grid" id="tracksGrid">
+        <!-- Tracks will be injected here by script.js -->
+      </section>
+    </main>
+
+    <footer class="player">
+      <div class="player-left">
+        <div class="track-info">
+          <img id="cover" src="assets/cover-placeholder.png" alt="cover">
+          <div>
+            <div id="title">No track loaded</div>
+            <div id="artist">—</div>
+          </div>
+        </div>
+      </div>
+      <div class="player-center">
+        <div class="controls">
+          <button id="prev" title="Previous">⏮</button>
+          <button id="play" title="Play">▶</button>
+          <button id="next" title="Next">⏭</button>
+        </div>
+        <div class="progress-wrap">
+          <input id="progress" type="range" min="0" max="100" value="0">
+          <div class="time"><span id="cur">0:00</span> / <span id="dur">0:00</span></div>
+        </div>
+      </div>
+      <div class="player-right">
+        <label class="vol">🔊 <input id="volume" type="range" min="0" max="1" step="0.01" value="0.8"></label>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
